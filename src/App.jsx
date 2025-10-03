@@ -75,11 +75,9 @@ function App() {
         padding: '15px',
         borderRadius: '8px'
       }}>
-        <h3 style={{ margin: '0 0 10px 0' }}>Điều khiển:</h3>
-        <p style={{ margin: '5px 0', fontSize: '14px' }}>WASD: Di chuyển</p>
-        <p style={{ margin: '5px 0', fontSize: '14px' }}>Space: Nhảy</p>
-        <p style={{ margin: '5px 0', fontSize: '14px' }}>Shift: Chạy</p>
-        <p style={{ margin: '5px 0', fontSize: '14px', color: '#90EE90' }}> Có thể di chuyển vào trong phòng!</p>
+        <h3 style={{ margin: '0 0 10px 0' }}>Control:</h3>
+        <p style={{ margin: '5px 0', fontSize: '14px' }}>WASD: moving</p>
+        <p style={{ margin: '5px 0', fontSize: '14px' }}>Mouse: camera</p>
       </div>
     </div>
   )
